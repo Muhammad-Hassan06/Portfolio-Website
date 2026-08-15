@@ -29,17 +29,17 @@ export const experienceTimeline = [
     tech: ["Scikit-Learn", "XGBoost", "Socket.io", "Stripe", "Clerk", "Tailwind CSS"]
   },
   {
-    period: "2022 - 2024",
-    role: "Bachelor of Science in Computer Science / AI",
-    company: "Higher Education Institute",
-    location: "Pakistan",
-    type: "Academic Degree",
-    description: "Degree specialization in Data Structures, Algorithms, Machine Learning Systems, Database Architecture, and Distributed Web Engineering.",
+    period: "2024 - 2028",
+    role: "Bachelor of Science in Computer Science & AI",
+    company: "NED University of Engineering and Technology",
+    location: "Karachi, Pakistan",
+    type: "Undergraduate Degree",
+    description: "Specializing in Data Structures, Algorithms, Machine Learning Systems, Database Architecture, and Distributed Software Engineering at NED University.",
     achievements: [
-      "Maintained top academic standing across Software Engineering & AI coursework.",
-      "Authored multiple research reports and real-world full-stack capstone projects."
+      "Pursuing BS Computer Science & AI at NED University of Engineering and Technology, Karachi.",
+      "Building cutting-edge full-stack applications, ML microservices, and autonomous multi-agent systems."
     ],
-    tech: ["C++", "Python", "SQL", "Data Structures", "Operating Systems", "Networking"]
+    tech: ["C++", "Python", "Data Structures", "Algorithms", "Database Systems", "Machine Learning"]
   }
 ];
 

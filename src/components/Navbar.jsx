@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Code2, Sparkles, Send, FileText } from 'lucide-react';
-import { Github } from './Icons';
+import { Github, Linkedin } from './Icons';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -100,6 +100,15 @@ const Navbar = () => {
               title="GitHub Profile"
             >
               <Github className="w-4 h-4" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/muhammad-hassan-0b32a93a5/"
+              target="_blank"
+              rel="noreferrer"
+              className="p-2.5 rounded-xl bg-slate-900/80 text-slate-300 hover:text-cyan-400 hover:bg-slate-800 border border-slate-800 transition-colors"
+              title="LinkedIn Profile"
+            >
+              <Linkedin className="w-4 h-4" />
             </a>
             <a
               href="#contact"

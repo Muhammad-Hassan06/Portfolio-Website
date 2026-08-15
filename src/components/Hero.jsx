@@ -121,6 +121,16 @@ const Hero = () => {
               >
                 <Github className="w-5 h-5" />
               </a>
+
+              <a
+                href="https://www.linkedin.com/in/muhammad-hassan-0b32a93a5/"
+                target="_blank"
+                rel="noreferrer"
+                className="p-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 border border-slate-800 transition-all duration-200"
+                title="View LinkedIn Profile"
+              >
+                <Linkedin className="w-5 h-5" />
+              </a>
             </motion.div>
 
             {/* Hero Stats */}

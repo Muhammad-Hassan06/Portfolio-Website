@@ -46,6 +46,15 @@ const Footer = () => {
             >
               <Github className="w-4 h-4" />
             </a>
+            <a
+              href="https://www.linkedin.com/in/muhammad-hassan-0b32a93a5/"
+              target="_blank"
+              rel="noreferrer"
+              className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 hover:text-cyan-400 hover:border-slate-700 transition-colors"
+              title="LinkedIn Profile"
+            >
+              <Linkedin className="w-4 h-4" />
+            </a>
             
             <button
               onClick={scrollToTop}
@@ -61,9 +70,6 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
           <p>© 2026 Muhammad Hassan. Built with React 19, Vite, Tailwind CSS & Framer Motion.</p>
-          <p className="flex items-center gap-1">
-            Engineered with <Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500 inline" /> for modern web & AI standards.
-          </p>
         </div>
 
       </div>

@@ -25,7 +25,7 @@ const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const emailAddress = "muhammadhassan.dev06@gmail.com";
+  const emailAddress = "muhammadhassan67895@gmail.com";
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(emailAddress);
@@ -122,6 +122,31 @@ const Contact = () => {
                 </div>
                 <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-900 text-purple-300 border border-purple-500/30">
                   58+ Repos
+                </span>
+              </div>
+            </a>
+
+            {/* LinkedIn Card */}
+            <a
+              href="https://www.linkedin.com/in/muhammad-hassan-0b32a93a5/"
+              target="_blank"
+              rel="noreferrer"
+              className="glass-card glass-card-hover rounded-2xl p-6 border border-slate-800 block space-y-3 group"
+            >
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-4">
+                  <div className="p-3 rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 group-hover:scale-110 transition-transform">
+                    <Linkedin className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-white text-lg group-hover:text-cyan-300 transition-colors">
+                      LinkedIn Profile
+                    </h3>
+                    <p className="text-slate-400 text-xs">Connect on LinkedIn</p>
+                  </div>
+                </div>
+                <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-900 text-cyan-300 border border-cyan-500/30">
+                  Connect ↗
                 </span>
               </div>
             </a>
